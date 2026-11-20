@@ -1,10 +1,17 @@
 [
   {
     "id": "seasons-of-change-2026",
+    "title": "Sheltering Belonging: A Benefit for Urban Pathways",
+    "date": "2026-12-06T14:00:00-04:00",
+    "location": "New York, NY",
+    "description": "The third and final event in our first NYC series, join us for Sheltering Belonging, an evening of music, games, crafts, and help us give back to the community! You can find more information and tickets at https://www.viewcy.com/event/sheltering_belonging."
+  },
+  {
+    "id": "seasons-of-change-2026",
     "title": "Seasons of Change: Composing Communities",
     "date": "2026-08-30T14:00:00-04:00",
     "location": "New York, NY",
-    "description": "Details coming soon: check back for the full program."
+    "description": "The second in our 2026 concert series, Composing Communities features music across multiple eras, with a focus on the importance of community and the building of communities across places, people, identities, and shared experiences."
   },
   {
     "id": "sheltering-belonging-2025",
